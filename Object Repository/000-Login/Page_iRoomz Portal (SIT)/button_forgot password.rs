@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_forgot password</name>
+   <tag></tag>
+   <elementGuidId>9590e53c-da04-4eba-a7e6-97cfb4a0f530</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' auth-forgot-button ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.auth-forgot-button</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>9b95053e-b469-4048-b52e-7d8191897c35</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>auth-forgot-button</value>
+      <webElementGuid>b84af270-5338-4a1a-b48e-d943ccbefff2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>273c804e-d783-44c5-9487-4d9f2e982900</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>forgot password</value>
+      <webElementGuid>2d6282f0-fbf8-49d6-b170-3a7e1ee1c3ef</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-33159e28239e5d537412b72e6344c3ff</value>
+      <webElementGuid>9a4543e3-1a60-45b2-9d9a-73437b7a94f9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' auth-forgot-button ')]</value>
+      <webElementGuid>cd5c960f-fb30-4a3c-ae8c-3d1fff6e05d9</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' auth-forgot-button ')]</value>
+      <webElementGuid>aba5b87c-1f9f-4a8b-88da-271debd14825</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = 'forgot password' or . = 'forgot password')]</value>
+      <webElementGuid>8ba62cc3-e3cd-4c0d-ab20-bf9acf7d3e83</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

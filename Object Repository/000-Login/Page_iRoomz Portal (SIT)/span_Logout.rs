@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Logout</name>
+   <tag></tag>
+   <elementGuidId>11ef3830-ba72-4c62-bcfa-4122738ad468</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' menu-title ') and contains(concat(' ', normalize-space(@class), ' '), ' menu-gap ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.menu-title.menu-gap</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>806f17cc-fbc7-455c-bdfb-dd675919a608</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>menu-title menu-gap</value>
+      <webElementGuid>f777c641-088b-4bd0-ad78-f98d19bef023</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Logout</value>
+      <webElementGuid>14b53e7c-d81d-4bd2-aadd-7b7fd184490d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-dc20c46818270acf1f9d00411fcc13ae</value>
+      <webElementGuid>7c36163e-e4da-40a1-bddd-d93dc0643133</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' menu-title ') and contains(concat(' ', normalize-space(@class), ' '), ' menu-gap ')]</value>
+      <webElementGuid>2419343c-7cf1-47fe-ba81-3b8f940b279d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' menu-title ') and contains(concat(' ', normalize-space(@class), ' '), ' menu-gap ')]</value>
+      <webElementGuid>8ac1ab47-602a-4a62-9ae4-6944f4783147</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Logout' or . = 'Logout')]</value>
+      <webElementGuid>4e58e7e5-4094-4e8c-b2e2-68fd5c1d0424</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
